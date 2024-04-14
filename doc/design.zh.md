@@ -547,6 +547,5 @@ LIFE_WY0102,文缘1楼,女生宿舍,res\wydorm.jpg,10,1
 
 ## 11. 联系与致谢
 
-- **项目设计总监**：Andy Wen
 - **技术联系**：ke.huang23@xjtlu.edu.cn
 - **所属院校**：西交利物浦大学（Xi'an Jiaotong-Liverpool University）

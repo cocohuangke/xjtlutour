@@ -42,8 +42,8 @@ XJTLU Tour 是一款基于真实校园卫星图的 2D 探索游戏。玩家以�
 ## 项目结构
 
 ```
-xjtlutour/
-├── src/                          # 源代码
+xjtlu-tour/
+├── src/                          # 源代码与 VS 项目
 │   ├── main.cpp                  # 程序入口
 │   ├── game.h / game.cpp         # 游戏主循环与状态机
 │   ├── maze.h / maze.cpp         # 校园地图与迷宫系统
@@ -57,6 +57,9 @@ xjtlutour/
 │   ├── define.h                  # 全局定义
 │   ├── fileio.h                  # 文件 I/O
 │   ├── testfinder.cpp            # A* 算法独立测试
+│   ├── xjtlu-tour.sln            # VS 解决方案
+│   ├── xjtlu-tour.vcxproj        # VS 项目文件
+│   ├── xjtlutour.vcxproj         # VS 项目文件（备选）
 │   ├── res/                      # 资源文件
 │   │   ├── xjtlumap.jpg          # 校园实景地图
 │   │   ├── xjtlumaze.png         # 色键迷宫图（编码建筑区域）
@@ -69,16 +72,20 @@ xjtlutour/
 │   │   ├── xphenpath.csv         # NPC 鸡巡逻路线
 │   │   ├── xpowlpath.csv         # NPC 猫头鹰巡逻路线
 │   │   ├── xpcatpath.csv         # NPC 猫巡逻路线
-│   │   ├── *.mp3                 # 音频资源
+│   │   ├── Help.txt              # 游戏帮助文本
+│   │   ├── welcome.jpg           # 欢迎界面图片
+│   │   ├── win.png               # 通关界面图片
+│   │   ├── *.mp3                 # 音频资源（bgm、goal、hit、readygo、prelude 等）
 │   │   └── ...                   # 其他图片资源
-│   ├── xjtlu-tour.sln            # VS 解决方案
-│   ├── xjtlu-tour.vcxproj        # VS 项目文件
-│   └── xjtlu-tour.exe            # 编译产物
-├── doc/                          # 设计文档与素材
+├── doc/                          # 设计文档
+│   ├── design.md                 # 设计文档（英文）
+│   └── design.zh.md              # 设计文档（中文）
+├── workplace/                    # 设计素材与原始资料
 │   ├── campus_map.pdf            # 校园官方地图
 │   ├── *.psd                     # Photoshop 设计稿
 │   └── *.png / *.jpg             # 概念图与截图
-└── bak/                          # 备份（旧项目 UFOWARS2021）
+├── README.md                     # 项目说明（英文）
+└── README.zh.md                  # 项目说明（中文）
 ```
 
 ## 构建指南
@@ -129,7 +136,4 @@ main.cpp
 
 如有任何问题，请联系：ke.huang23@xjtlu.edu.cn
 
-## 致谢
 
-- **项目设计总监**：Andy Wen
-- 西交利物浦大学计算机科学与技术专业课程项目

@@ -42,8 +42,8 @@ XJTLU Tour is a 2D exploration game based on a real campus satellite image. Play
 ## Project Structure
 
 ```
-xjtlutour/
-├── src/                          # Source code
+xjtlu-tour/
+├── src/                          # Source code & VS project
 │   ├── main.cpp                  # Program entry point
 │   ├── game.h / game.cpp         # Game main loop and state machine
 │   ├── maze.h / maze.cpp         # Campus map and maze system
@@ -57,6 +57,9 @@ xjtlutour/
 │   ├── define.h                  # Global definitions
 │   ├── fileio.h                  # File I/O
 │   ├── testfinder.cpp            # Standalone A* algorithm test
+│   ├── xjtlu-tour.sln            # VS solution
+│   ├── xjtlu-tour.vcxproj        # VS project file
+│   ├── xjtlutour.vcxproj         # VS project file (alternative)
 │   ├── res/                      # Resource files
 │   │   ├── xjtlumap.jpg          # Campus satellite map
 │   │   ├── xjtlumaze.png         # Color-keyed maze image (encodes building zones)
@@ -69,16 +72,20 @@ xjtlutour/
 │   │   ├── xphenpath.csv         # NPC Hen patrol route
 │   │   ├── xpowlpath.csv         # NPC Owl patrol route
 │   │   ├── xpcatpath.csv         # NPC Cat patrol route
-│   │   ├── *.mp3                 # Audio resources
+│   │   ├── Help.txt              # In-game help text
+│   │   ├── welcome.jpg           # Welcome screen image
+│   │   ├── win.png               # Victory screen image
+│   │   ├── *.mp3                 # Audio resources (bgm, goal, hit, readygo, prelude, etc.)
 │   │   └── ...                   # Other image resources
-│   ├── xjtlu-tour.sln            # VS solution
-│   ├── xjtlu-tour.vcxproj        # VS project file
-│   └── xjtlu-tour.exe            # Compiled binary
-├── doc/                          # Design documents and assets
+├── doc/                          # Design documents
+│   ├── design.md                 # Design document (English)
+│   └── design.zh.md              # Design document (Chinese)
+├── workplace/                    # Design assets & source materials
 │   ├── campus_map.pdf            # Official campus map
 │   ├── *.psd                     # Photoshop design files
 │   └── *.png / *.jpg             # Concept art and screenshots
-└── bak/                          # Backup (legacy project UFOWARS2021)
+├── README.md                     # Project README (English)
+└── README.zh.md                  # Project README (Chinese)
 ```
 
 ## Build Guide
@@ -129,7 +136,3 @@ Game content is configured through CSV files, allowing expansion without code ch
 
 For any questions, please contact: ke.huang23@xjtlu.edu.cn
 
-## Acknowledgments
-
-- **Project Design Director**: Andy Wen
-- Xi'an Jiaotong-Liverpool University, Computer Science and Technology course project

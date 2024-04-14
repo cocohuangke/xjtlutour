@@ -547,6 +547,5 @@ The following methods are declared but not yet implemented in the `CNPChar` clas
 
 ## 11. Contact & Acknowledgments
 
-- **Project Design Director**: Andy Wen
 - **Technical Contact**: ke.huang23@xjtlu.edu.cn
 - **Institution**: Xi'an Jiaotong-Liverpool University (XJTLU)
