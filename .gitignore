@@ -1,0 +1,40 @@
+# Visual Studio
+.vs/
+x64/
+Debug/
+Release/
+*.user
+*.suo
+*.ncb
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+ipch/
+
+# Compiled Object files
+*.obj
+*.o
+*.pdb
+
+# Executables
+*.exe
+*.dll
+
+# Build results
+*.lib
+*.exp
+*.ilk
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Archives (large binary files)
+*.zip
+*.psd
+
+# Backup directory
+bak/
